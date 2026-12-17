@@ -3,113 +3,299 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FingerTrip — Privacy Policy | RedAppleGames</title>
+  <title>Privacy Policy — FingerTrip (RedAppleGames)</title>
   <style>
+    :root {
+      --bg: #080A0F;
+      --card: #101520;
+      --border: #1E293B;
+      --text: #E6EDF7;
+      --muted: #94A3B8;
+      --blue: #00B0FF;
+      --green: #00E676;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      padding: 32px 20px;
-      background-color: #080A0F;
-      color: #E6EDF3;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(rgba(22, 34, 56, 0.35) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(22, 34, 56, 0.35) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: var(--text);
       line-height: 1.65;
+      padding: 28px 16px 64px;
     }
     .container {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
     }
-    h1 {
-      color: #FFFFFF;
-      font-size: 1.8rem;
-      margin-bottom: 6px;
+    .lang-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
     }
-    h2 {
-      color: #00B0FF;
-      font-size: 1.15rem;
-      margin-top: 26px;
-      margin-bottom: 8px;
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+      color: var(--blue);
+      text-transform: uppercase;
+    }
+    .lang-links {
+      display: flex;
+      gap: 10px;
+    }
+    .lang-links a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .lang-links a:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+    .card {
+      background: rgba(16, 21, 32, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      color: #FFFFFF;
     }
     .meta {
-      color: #8B949E;
+      color: var(--muted);
       font-size: 0.92rem;
-      margin-bottom: 24px;
+      margin: 0 0 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
     }
-    a {
-      color: #00E676;
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.12rem;
+      color: var(--blue);
     }
-    hr {
-      border: 0;
-      border-top: 1px solid #1C263B;
-      margin: 42px 0;
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
     }
     ul {
-      padding-left: 20px;
+      margin: 8px 0 14px 20px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--green);
+      word-break: break-word;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    strong {
+      color: #FFFFFF;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.45rem; }
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>Privacy Policy — FingerTrip</h1>
-    <div class="meta">Developer: <strong>RedAppleGames</strong> &bull; Last Updated: December 17, 2026</div>
+    <nav class="lang-bar" aria-label="Language navigation">
+      <div class="brand">RedAppleGames • FingerTrip</div>
+      <div class="lang-links">
+        <a href="#en">English</a>
+        <a href="#tr">Türkçe</a>
+      </div>
+    </nav>
 
-    <p>RedAppleGames ("we", "our", or "us") built the <strong>FingerTrip</strong> mobile game as a free-to-play, ad-supported application. This Privacy Policy explains how information is handled when you use FingerTrip.</p>
+    <!-- ENGLISH -->
+    <section id="en" class="card" lang="en">
+      <h1>Privacy Policy — FingerTrip</h1>
+      <p class="meta"><strong>Developer:</strong> RedAppleGames &bull; <strong>Last Updated:</strong> December 17, 2026</p>
 
-    <h2>1. Information We Collect Directly</h2>
-    <p>FingerTrip does not require account registration and we do not directly collect, store, or sell personally identifiable information such as your name, address, phone number, or email address.</p>
+      <p>
+        RedAppleGames ("we", "our", or "us") built the <strong>FingerTrip</strong> mobile game as a free-to-play,
+        ad-supported application. This Privacy Policy explains how information is handled when you use FingerTrip.
+      </p>
 
-    <h2>2. Local Device Storage &amp; Automatic Language Selection</h2>
-    <ul>
-      <li><strong>Game Progress:</strong> High scores, daily lives, tutorial preferences, and audio settings are stored strictly locally on your device.</li>
-      <li><strong>Language Selection:</strong> FingerTrip reads basic device locale or network/SIM country code strictly on-device to display the game in Turkish or English. We do not request GPS/location permissions and do not transmit this information to any server.</li>
-    </ul>
+      <h2>1. Information We Collect Directly</h2>
+      <p>
+        FingerTrip does not require account registration or sign-in, and we do not directly collect, store, or sell
+        personally identifiable information such as your name, physical address, phone number, or email address.
+      </p>
 
-    <h2>3. Third-Party Services &amp; Advertising (Google AdMob)</h2>
-    <p>FingerTrip uses <strong>Google AdMob</strong> to display rewarded and interstitial advertisements. Google and its advertising partners may automatically collect information such as your device's Advertising ID, IP address, device model, OS version, and basic ad interaction/diagnostic data to serve, personalize, and measure ads.</p>
-    <ul>
-      <li>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
-      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
-      <li>You can reset or limit personalized ads anytime in Android settings (<em>Settings &rarr; Google &rarr; Ads</em>).</li>
-    </ul>
+      <h2>2. Local Device Storage, Automatic Language Selection &amp; Data Deletion</h2>
+      <ul>
+        <li>
+          <strong>Game Progress:</strong> High scores, daily lives, tutorial preferences, and audio settings are
+          stored strictly locally on your device.
+        </li>
+        <li>
+          <strong>Language Selection:</strong> FingerTrip reads basic device locale or network/SIM country code
+          strictly on-device to display the game in Turkish or English. We do not request GPS/location permissions
+          and do not transmit this information to any server.
+        </li>
+        <li>
+          <strong>Data Retention &amp; Deletion:</strong> All local game data remains on your device and is
+          permanently deleted when you uninstall FingerTrip or clear the app's storage in your Android device
+          settings. Data processed by Google AdMob is governed by Google's retention and deletion policies.
+        </li>
+      </ul>
 
-    <h2>4. Children's Privacy</h2>
-    <p>FingerTrip is not directed to children under the age of 13. We do not knowingly collect personal data from children. If you believe a child has provided personal data through a third-party service, please contact us.</p>
+      <h2>3. Third-Party Services &amp; Advertising (Google AdMob)</h2>
+      <p>
+        FingerTrip uses <strong>Google AdMob</strong> to display rewarded and interstitial advertisements. Google and
+        its advertising partners may automatically collect and process certain data — such as your device's
+        Advertising ID, approximate location (derived from IP address), IP address, device model, OS version,
+        app interaction events, and basic diagnostic/performance data — to serve, personalize, and measure ads.
+      </p>
+      <ul>
+        <li>
+          How Google uses data from partner apps:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/technologies/partner-sites
+          </a>
+        </li>
+        <li>
+          Google Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/privacy
+          </a>
+        </li>
+      </ul>
+      <p>
+        You can reset your Advertising ID or opt out of personalized ads at any time in your Android settings
+        (<strong>Settings &rarr; Google &rarr; Ads</strong>).
+      </p>
 
-    <h2>5. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any updates will be published on this page with a revised "Last Updated" date.</p>
+      <h2>4. Children's Privacy</h2>
+      <p>
+        FingerTrip is not directed to children under the age of 13. We do not knowingly collect personal data from
+        children under 13. If you believe a child has provided personal data through a third-party service, please
+        contact us so we can assist promptly.
+      </p>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, contact us at: <strong>BURAYA-EPOSTA-ADRESINI-YAZ@gmail.com</strong></p>
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be published on this page with a
+        revised "Last Updated" date.
+      </p>
 
-    <hr />
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy, please contact us at:
+        <a href="mailto:rappleplay@gmail.com">rappleplay@gmail.com</a>
+      </p>
+    </section>
 
-    <h1>Gizlilik Politikası — FingerTrip</h1>
-    <div class="meta">Geliştirici: <strong>RedAppleGames</strong> &bull; Son Güncelleme: 17 Aralık 2026</div>
+    <!-- TURKISH -->
+    <section id="tr" class="card" lang="tr">
+      <h1>Gizlilik Politikası — FingerTrip</h1>
+      <p class="meta"><strong>Geliştirici:</strong> RedAppleGames &bull; <strong>Son Güncelleme:</strong> 17 Aralık 2026</p>
 
-    <p>RedAppleGames olarak <strong>FingerTrip</strong> mobil oyununu ücretsiz ve reklam destekli olarak sunuyoruz. Bu Gizlilik Politikası, oyunu kullandığınızda verilerin nasıl işlendiğini açıklar.</p>
+      <p>
+        RedAppleGames olarak <strong>FingerTrip</strong> mobil oyununu ücretsiz ve reklam destekli olarak sunuyoruz.
+        Bu Gizlilik Politikası, FingerTrip'i kullandığınızda verilerin nasıl işlendiğini açıklar.
+      </p>
 
-    <h2>1. Doğrudan Topladığımız Bilgiler</h2>
-    <p>FingerTrip üyelik veya giriş gerektirmez. Adınız, adresiniz, telefon numaranız veya e-posta adresiniz gibi kimliğinizi doğrudan belirleyen kişisel verileri toplamıyor, saklamıyor ve satmıyoruz.</p>
+      <h2>1. Doğrudan Topladığımız Bilgiler</h2>
+      <p>
+        FingerTrip üyelik veya giriş gerektirmez. Adınız, açık adresiniz, telefon numaranız veya e-posta adresiniz
+        gibi kimliğinizi doğrudan belirleyen kişisel verileri toplamıyor, saklamıyor ve satmıyoruz.
+      </p>
 
-    <h2>2. Cihaz İçi Kayıt ve Otomatik Dil Seçimi</h2>
-    <ul>
-      <li><strong>Oyun İlerlemesi:</strong> Rekor skoru, günlük can hakkı, eğitim kartı tercihleri ve ses ayarları yalnızca kendi cihazınızda yerel olarak saklanır.</li>
-      <li><strong>Dil Seçimi:</strong> Oyun dilini (Türkçe / İngilizce) otomatik belirlemek için yalnızca cihaz içi dil/bölge bilgisi okunur. Konum (GPS) izni istenmez ve bu bilgi herhangi bir sunucuya gönderilmez.</li>
-    </ul>
+      <h2>2. Cihaz İçi Kayıt, Otomatik Dil Seçimi ve Veri Silme</h2>
+      <ul>
+        <li>
+          <strong>Oyun İlerlemesi:</strong> Rekor skoru, günlük can hakkı, eğitim kartı tercihleri ve ses ayarları
+          yalnızca kendi cihazınızda yerel olarak saklanır.
+        </li>
+        <li>
+          <strong>Dil Seçimi:</strong> Oyun dilini (Türkçe / İngilizce) otomatik belirlemek için yalnızca cihaz içi
+          dil/bölge bilgisi okunur. Konum (GPS) izni istenmez ve bu bilgi herhangi bir sunucuya gönderilmez.
+        </li>
+        <li>
+          <strong>Veri Saklama ve Silme:</strong> Tüm yerel oyun verileri yalnızca cihazınızda tutulur; FingerTrip'i
+          cihazınızdan kaldırdığınızda veya Android uygulama ayarlarından uygulama verilerini temizlediğinizde
+          kalıcı olarak silinir. Google AdMob tarafından işlenen veriler Google'ın saklama politikalarına tabidir.
+        </li>
+      </ul>
 
-    <h2>3. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)</h2>
-    <p>FingerTrip, ödüllü ve geçiş reklamları göstermek için <strong>Google AdMob</strong> hizmetini kullanır. Google ve reklam iş ortakları; reklam sunumu, ölçümü ve performans analizi amacıyla Cihaz/Reklam Kimliği (Advertising ID), IP adresi, cihaz modeli ve temel etkileşim/teşhis verilerini toplayabilir.</p>
-    <ul>
-      <li>Google Gizlilik Politikası: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
-      <li>Android cihazınızda <em>Ayarlar &rarr; Google &rarr; Reklamlar</em> menüsünden reklam kişiselleştirmesini dilediğiniz zaman kapatabilir veya sıfırlayabilirsiniz.</li>
-    </ul>
+      <h2>3. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)</h2>
+      <p>
+        FingerTrip, ödüllü ve geçiş reklamları göstermek için <strong>Google AdMob</strong> hizmetini kullanır.
+        Google ve reklam iş ortakları; reklam sunumu, kişiselleştirme, ölçüm ve performans analizi amacıyla
+        Cihaz/Reklam Kimliği (Advertising ID), yaklaşık konum (IP adresi üzerinden), IP adresi, cihaz modeli,
+        işletim sistemi sürümü ve temel etkileşim/teşhis verilerini otomatik olarak toplayabilir.
+      </p>
+      <ul>
+        <li>
+          Google'ın iş ortağı uygulamalardan verileri nasıl kullandığı:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/technologies/partner-sites
+          </a>
+        </li>
+        <li>
+          Google Gizlilik Politikası:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/privacy
+          </a>
+        </li>
+      </ul>
+      <p>
+        Android cihazınızda <strong>Ayarlar &rarr; Google &rarr; Reklamlar</strong> menüsünden reklam
+        kişiselleştirmesini dilediğiniz zaman kapatabilir veya Reklam Kimliğinizi sıfırlayabilirsiniz.
+      </p>
 
-    <h2>4. Çocukların Gizliliği</h2>
-    <p>FingerTrip 13 yaş altındaki çocuklara yönelik olarak tasarlanmamıştır ve bilerek çocuklardan kişisel veri toplamaz.</p>
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>
+        FingerTrip 13 yaş altındaki çocuklara yönelik olarak tasarlanmamıştır ve bilerek 13 yaş altındaki
+        çocuklardan kişisel veri toplamaz. Bir çocuğun üçüncü taraf hizmetler aracılığıyla kişisel veri paylaştığını
+        düşünüyorsanız lütfen bizimle iletişime geçin.
+      </p>
 
-    <h2>5. Değişiklikler</h2>
-    <p>Bu gizlilik politikası gerektiğinde güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır.</p>
+      <h2>5. Değişiklikler</h2>
+      <p>
+        Bu gizlilik politikası gerektiğinde güncellenebilir; güncel sürüm revize edilen "Son Güncelleme" tarihiyle
+        her zaman bu sayfada yayınlanır.
+      </p>
 
-    <h2>6. İletişim</h2>
-    <p>Gizlilik politikasıyla ilgili sorularınız için bize ulaşabilirsiniz: <strong>rappleplay@gmail.com</strong></p>
+      <h2>6. İletişim</h2>
+      <p>
+        Gizlilik politikasıyla ilgili sorularınız veya talepleriniz için bize ulaşabilirsiniz:
+        <a href="mailto:rappleplay@gmail.com">rappleplay@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 RedAppleGames. All rights reserved.
+    </footer>
   </div>
 </body>
 </html>
